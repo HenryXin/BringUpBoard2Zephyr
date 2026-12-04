@@ -1,6 +1,6 @@
 # Supported Boards
 
-**Total supported boards: 6**
+**Total supported boards: 7**
 
 ## 1. WeActStudio STM32H723 Core Board
 ![WeActStudio STM32H723 Core Board](pic/WeActStudio%20STM32H723%20Core%20Board.jpeg)
@@ -38,3 +38,8 @@
 - Supported example: `hello_world`
 - source code: https://github.com/HenryXin/zephyr/tree/add_weact_gb32f303cct6_bluepill
 - Note the code was based on gd32f403, no gdb32f303 real port exists.
+
+## 7. LilyGo EPD47
+- URL: https://github.com/HenryXin/LilyGo-EPD47
+- source code: https://github.com/HenryXin/zephyr/tree/add_lilygo_epd47_t5_esp32_wrovere
+- Media: [lilygo_epd47_t5_esp32_wrover.mp4](video/lilygo_epd47_t5_esp32_wrover.mp4)
