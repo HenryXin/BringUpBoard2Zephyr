@@ -1,6 +1,6 @@
 # Supported Boards
 
-**Total supported boards: 7**
+**Total supported boards: 8**
 
 ## 1. WeActStudio STM32H723 Core Board
 ![WeActStudio STM32H723 Core Board](pic/WeActStudio%20STM32H723%20Core%20Board.jpeg)
@@ -43,3 +43,10 @@
 - URL: https://github.com/HenryXin/LilyGo-EPD47
 - source code: https://github.com/HenryXin/zephyr/tree/add_lilygo_epd47_t5_esp32_wrovere
 - Media: [lilygo_epd47_t5_esp32_wrover.mp4](video/lilygo_epd47_t5_esp32_wrover.mp4)
+
+## 8. PROPIX PowerMCU NanoM0-LPC1114
+![PROPIX PowerMCU NanoM0-LPC1114](pic/unknown_lpc114devkit.jpeg)
+![Hello World on PROPIX PowerMCU NanoM0-LPC1114](pic/unknown_lpc114devkit.png)
+- Schematic: PROPIX electronic NanoM0
+- Supported example: `hello_world`
+- source code: https://github.com/HenryXin/zephyr/tree/add-unknown-lpc1114-devkit
