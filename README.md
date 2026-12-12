@@ -1,6 +1,13 @@
 # BringUpBoard2Zephyr
 
-A [Cursor](https://cursor.com) skill generated with cursor-agent to help add new board support for [Zephyr RTOS](https://zephyrproject.org/).
+Agent skills for [Cursor](https://cursor.com) and [Google Antigravity CLI (`agy`)](https://antigravity.google/) to help add new board support for [Zephyr RTOS](https://zephyrproject.org/).
+
+## Available skills
+
+- **Cursor**: [`src/zephyr-board-bringup/`](src/zephyr-board-bringup/SKILL.md) — generated with cursor-agent.
+- **Google Antigravity CLI (`agy`)**: [`src/zephyr-board-bringup-agy/`](src/zephyr-board-bringup-agy/SKILL.md) — Antigravity CLI skill with progressive disclosure and standard `references/`, `examples/`, and `resources/` structure.
+
+See [`doc/howto.md`](doc/howto.md) for installation and setup instructions for both Cursor and Antigravity CLI.
 
 ## Goal
 
@@ -8,7 +15,7 @@ Make bringing up Zephyr on different boards as approachable as ESP32 is for elec
 
 ## Share your success
 
-If you get a board working with Zephyr using this skill, please share your story. When a board is confirmed working, add it to [`boards/list.md`](boards/list.md) so others can find it.
+If you get a board working with Zephyr using these skills, please share your story. When a board is confirmed working, add it to [`boards/list.md`](boards/list.md) so others can find it.
 
 ## Upstream submissions
 

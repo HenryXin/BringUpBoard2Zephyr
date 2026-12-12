@@ -1,6 +1,6 @@
 # Supported Boards
 
-**Total supported boards: 8**
+**Total supported boards: 9**
 
 ## 1. WeActStudio STM32H723 Core Board
 ![WeActStudio STM32H723 Core Board](pic/WeActStudio%20STM32H723%20Core%20Board.jpeg)
@@ -50,3 +50,10 @@
 - Schematic: PROPIX electronic NanoM0
 - Supported example: `hello_world`
 - source code: https://github.com/HenryXin/zephyr/tree/add-unknown-lpc1114-devkit
+
+## 9. WeAct Studio AT32F403ACGU7 BlackPill
+![WeAct Studio AT32F403ACGU7 BlackPill](pic/WeAct%20Studio%20AT32F403ACGU7%20BlackPill.png)
+- URL: https://github.com/WeActStudio/WeActStudio.BlackPill
+- Supported example: `hello_world`, `blinky`
+- source code: https://github.com/HenryXin/zephyr/tree/add_weact_at32f4_core_board
+- Brought up using the Google Antigravity CLI (`agy`) skill (`zephyr-board-bringup-agy`), including native HWMv2 SoC support for Artery AT32F403ACGU7.
