@@ -7,7 +7,7 @@ Agent skills for [Cursor](https://cursor.com) and [Google Antigravity CLI (`agy`
 - **Cursor**: [`src/zephyr-board-bringup/`](src/zephyr-board-bringup/SKILL.md) — generated with cursor-agent.
 - **Google Antigravity CLI (`agy`)**: [`src/zephyr-board-bringup-agy/`](src/zephyr-board-bringup-agy/SKILL.md) — Antigravity CLI skill with progressive disclosure and standard `references/`, `examples/`, and `resources/` structure.
 
-See [`doc/howto.md`](doc/howto.md) for installation and setup instructions for both Cursor and Antigravity CLI.
+See [`doc/howto.md`](doc/howto.md) for installation and setup instructions ([Cursor setup](doc/howto.md#cursor-agent-skill-zephyr-board-bringup) | [Antigravity CLI setup](doc/howto.md#google-antigravity-cli-agy-skill-zephyr-board-bringup-agy)).
 
 ## Goal
 

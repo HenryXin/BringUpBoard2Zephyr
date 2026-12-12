@@ -1,8 +1,19 @@
-# Howto: Install the zephyr-board-bringup skill on a new machine
+# Howto: Install the Zephyr Board Bring-Up Skills
 
-This guide installs the **Cursor Agent skill** package so you can run Zephyr board bring-up workflows on another machine. It does **not** install Zephyr itself — you still need a west/Zephyr workspace when you run the skill through Phase C and beyond.
+This guide covers installing the Zephyr board bring-up skills on a new machine:
 
-## What you are installing
+- [Cursor Agent skill (`zephyr-board-bringup`)](#cursor-agent-skill-zephyr-board-bringup)
+- [Google Antigravity CLI (`agy`) skill (`zephyr-board-bringup-agy`)](#google-antigravity-cli-agy-skill-zephyr-board-bringup-agy)
+
+Neither skill installs Zephyr itself — you still need a west/Zephyr workspace when running Phase C and beyond.
+
+---
+
+## Cursor Agent skill (`zephyr-board-bringup`)
+
+This section installs the **Cursor Agent skill** package so you can run Zephyr board bring-up workflows on another machine.
+
+### What you are installing
 
 Copy this directory tree intact:
 
@@ -25,13 +36,13 @@ Source path in this repo:
 
 Do **not** put the skill under `~/.cursor/skills-cursor/` — that path is reserved for Cursor’s built-in skills.
 
-## Prerequisites
+### Prerequisites
 
 - [Cursor](https://cursor.com/) with Agent available
 - Access to this skill package (clone/copy this repo, or copy only the skill folder)
 - Optional for end-to-end bring-up later: a Zephyr west workspace + toolchain
 
-## Choose an install location
+### Choose an install location
 
 | Mode | Path | When to use |
 |------|------|-------------|
@@ -40,7 +51,7 @@ Do **not** put the skill under `~/.cursor/skills-cursor/` — that path is reser
 
 Pick one. Project install is the default for this skill.
 
-## Install (project)
+### Install (project)
 
 From the machine that already has the skill package:
 
@@ -55,7 +66,7 @@ cp -a "$SOURCE" "$DEST"
 
 Or copy the whole repo and open it (or a project that already contains `.cursor/skills/zephyr-board-bringup/`) in Cursor.
 
-## Install (personal)
+### Install (personal)
 
 ```sh
 SOURCE=/path/to/zephyr_board_bringup/.cursor/skills/zephyr-board-bringup
@@ -65,7 +76,7 @@ mkdir -p "$HOME/.cursor/skills"
 cp -a "$SOURCE" "$DEST"
 ```
 
-## Verify the install
+### Verify the install
 
 1. Confirm files exist under the chosen destination:
    - `SKILL.md`
@@ -80,7 +91,7 @@ cp -a "$SOURCE" "$DEST"
    - `disable-model-invocation: true`
 3. Restart Cursor or open a new Agent chat in a workspace that can see that skills path if the skill does not appear yet.
 
-## Invoke the skill
+### Invoke the skill
 
 The skill is **explicit-invoke only** (`disable-model-invocation: true`). In Agent chat, name it, for example:
 
@@ -95,7 +106,7 @@ Have ready when you start:
 | Vendor hint / doc URLs / local docs | Helpful |
 | Path to your Zephyr west workspace | Before SoC match / board creation |
 
-## After install: running bring-up
+### After install: running bring-up
 
 Once installed, the skill walks phases A–E (collect references → identify CPU → match Zephyr SoC → create board support → sample build + board `howto.md`). Details live in the skill’s `SKILL.md`.
 
@@ -107,13 +118,13 @@ You still need:
 
 For package structure checks without hardware, see `specs/001-board-bringup-skill/quickstart.md`.
 
-## Update or remove
+### Update or remove
 
 **Update** — replace the installed folder with a fresh copy of `.cursor/skills/zephyr-board-bringup/` from this repo (same `cp -a` as above).
 
 **Remove** — delete the installed `zephyr-board-bringup/` directory from the project or personal skills path.
 
-## Troubleshooting
+### Troubleshooting
 
 | Symptom | What to check |
 |---------|----------------|
@@ -124,11 +135,11 @@ For package structure checks without hardware, see `specs/001-board-bringup-skil
 
 ---
 
-# Howto: Install the zephyr-board-bringup-agy skill for Antigravity CLI (`agy`)
+## Google Antigravity CLI (`agy`) skill (`zephyr-board-bringup-agy`)
 
-This guide installs the **Antigravity CLI (`agy`) skill** package so you can run Zephyr board bring-up workflows with Antigravity. It does **not** install Zephyr itself — you still need a west/Zephyr workspace when running Phase C and beyond.
+This section installs the **Antigravity CLI (`agy`) skill** package so you can run Zephyr board bring-up workflows with Antigravity.
 
-## What you are installing
+### What you are installing
 
 Copy this directory tree intact:
 
@@ -154,13 +165,13 @@ src/zephyr-board-bringup-agy/
 
 Do **not** place user skills under `~/.gemini/antigravity-cli/builtin/skills/` — that directory is reserved for Antigravity’s built-in skills.
 
-## Prerequisites
+### Prerequisites
 
 - [Google Antigravity CLI (`agy`)](https://antigravity.google/) installed and authenticated (run `agy` once to complete sign-in)
 - Access to this skill package (clone/copy this repo, or copy `src/zephyr-board-bringup-agy/`)
 - Optional for end-to-end bring-up later: a Zephyr west workspace + toolchain
 
-## Choose an install location
+### Choose an install location
 
 | Mode | Path | When to use |
 |------|------|-------------|
@@ -170,7 +181,7 @@ Do **not** place user skills under `~/.gemini/antigravity-cli/builtin/skills/` �
 
 If the same skill name exists in multiple locations, **workspace** skills take precedence over **global** skills.
 
-## Install (project)
+### Install (project)
 
 ```sh
 # Adjust SOURCE and DEST for your paths
@@ -181,7 +192,7 @@ mkdir -p "$(dirname "$DEST")"
 cp -a "$SOURCE" "$DEST"
 ```
 
-## Install (global / personal)
+### Install (global / personal)
 
 ```sh
 SOURCE=/path/to/BringUpBoard2Zephyr/src/zephyr-board-bringup-agy
@@ -191,7 +202,7 @@ mkdir -p "$HOME/.gemini/config/skills"
 cp -a "$SOURCE" "$DEST"
 ```
 
-## Install via `skills.json` (in-place, no copy)
+### Install via `skills.json` (in-place, no copy)
 
 To load the skill directly from this repository’s `src/` folder without copying it, create `.agents/skills.json` at the repo root:
 
@@ -221,7 +232,7 @@ Or register it globally in `~/.gemini/config/skills.json` using an absolute path
 
 > Using `include_only` avoids also scanning the Cursor skill in `src/zephyr-board-bringup/`.
 
-## Verify the install
+### Verify the install
 
 1. Confirm all six files exist under the chosen destination (or `src/zephyr-board-bringup-agy/` when using `skills.json`):
    - `SKILL.md`
@@ -235,7 +246,7 @@ Or register it globally in `~/.gemini/config/skills.json` using an absolute path
    - non-empty `description`
 3. Start a new `agy` session inside the target project directory so Antigravity discovers the skill.
 
-## Invoke the skill
+### Invoke the skill
 
 Antigravity uses **progressive disclosure**: only the skill’s `name` and `description` are loaded initially, and the full `SKILL.md` is read on demand when relevant or requested.
 
@@ -254,16 +265,16 @@ Have ready when you start:
 
 **Sandbox note**: Antigravity CLI runs terminal commands in a sandbox by default (workspace read/write, no network access). When downloading vendor docs or building in a Zephyr workspace located outside your current project directory, `agy` may prompt you to approve running specific commands outside the sandbox, or you can provide local reference files.
 
-## Update or remove
+### Update or remove
 
 - **Update** — replace the installed folder with a fresh copy of `src/zephyr-board-bringup-agy/` (`cp -a`), or pull the latest repo if registered via `skills.json`.
 - **Remove** — delete the installed `zephyr-board-bringup-agy/` directory from `.agents/skills/` or `~/.gemini/config/skills/` (or remove its entry from `skills.json`).
 
-## Troubleshooting (`agy`)
+### Troubleshooting (`agy`)
 
 | Symptom | What to check |
 |---------|---------------|
-| `agy` does not discover the skill | Confirm path is `.agents/skills/zephyr-board-bringup-agy/SKILL.md` or `~/.gemini/config/skills/zephyr-board-bringup-agy/SKILL.md` (not `builtin/skills/`), then start a new `agy` session |
+| `agy` does not discover the skill | Confirm path is `.agents/skills/zephyr-board-bringup-agy/SKILL.md` or `~/.gemini/config/skills/zephyr-board-bringup-agy/SKILL.md` (not `<project>/.gemini/skills/` or `builtin/skills/`), then start a new `agy` session |
 | Both Cursor and Antigravity skills load from `src/` | Add `"include_only": ["zephyr-board-bringup-agy"]` in `skills.json` |
 | Missing references or templates | Re-copy the full directory tree; all six files (`SKILL.md`, `references/`, `examples/`, `resources/templates/`) must be present |
 | Cannot download docs or access external Zephyr tree | Approve the unsandboxed command prompt in `agy`, or supply local doc paths and run from a workspace that includes your Zephyr tree |
