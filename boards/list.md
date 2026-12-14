@@ -64,3 +64,18 @@
 - Supported example: `hello_world`
 - source code: https://github.com/HenryXin/zephyr/tree/add_weact_ch32x035_coreboard
 - Note: the board RX is disconnected to run `hello_world` (power is taken from the RX wire).
+
+## CPU / MCU
+
+| # | Board | MCU / SoC | CPU |
+|---|---|---|---|
+| 1 | WeActStudio STM32H723 Core Board | STM32H723 | ARM Cortex-M7 |
+| 2 | ST STEVAL-STWINKT1B | STM32L4R9 | ARM Cortex-M4 |
+| 3 | FriendlyARM NanoPi NEO | Allwinner H3 | ARM Cortex-A7 |
+| 4 | LILYGO T-Higrow | ESP32 | Xtensa LX6 |
+| 5 | RA2E2 Fast Prototyping Board | R7FA2E2A72DNK | ARM Cortex-M23 |
+| 6 | WeAct BluePill-Plus | GD32F303CCT6 | ARM Cortex-M4 |
+| 7 | LilyGo EPD47 | ESP32-WROVER-E (ESP32) | Xtensa LX6 |
+| 8 | PROPIX NanoM0 | LPC1114 | ARM Cortex-M0 |
+| 9 | WeAct AT32F403ACGU7 BlackPill | AT32F403ACGU7 | ARM Cortex-M4 |
+| 10 | WeActStudio CH32X035CoreBoard | CH32X035 | RISC-V (WCH QingKe) |
