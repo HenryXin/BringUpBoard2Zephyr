@@ -1,13 +1,12 @@
 # BringUpBoard2Zephyr
 
-Agent skills for [Cursor](https://cursor.com) and [Google Antigravity CLI (`agy`)](https://antigravity.google/) to help add new board support for [Zephyr RTOS](https://zephyrproject.org/).
+An agent skill for [Cursor](https://cursor.com) and [Google Antigravity CLI (`agy`)](https://antigravity.google/) to help add new board support for [Zephyr RTOS](https://zephyrproject.org/).
 
-## Available skills
+## Available skill
 
-- **Cursor**: [`src/zephyr-board-bringup/`](src/zephyr-board-bringup/SKILL.md) — generated with cursor-agent.
-- **Google Antigravity CLI (`agy`)**: [`src/zephyr-board-bringup-agy/`](src/zephyr-board-bringup-agy/SKILL.md) — Antigravity CLI skill with progressive disclosure and standard `references/`, `examples/`, and `resources/` structure.
+[`src/zephyr-board-bringup/`](src/zephyr-board-bringup/SKILL.md) is the board bring-up skill for both Cursor and Google Antigravity CLI (`agy`). Install that same folder into each tool’s skills directory.
 
-See [`doc/howto.md`](doc/howto.md) for installation and setup instructions ([Cursor setup](doc/howto.md#cursor-agent-skill-zephyr-board-bringup) | [Antigravity CLI setup](doc/howto.md#google-antigravity-cli-agy-skill-zephyr-board-bringup-agy)).
+See [`doc/howto.md`](doc/howto.md) for installation ([Cursor](doc/howto.md#cursor) | [Antigravity CLI](doc/howto.md#google-antigravity-cli-agy)).
 
 ## Goal
 

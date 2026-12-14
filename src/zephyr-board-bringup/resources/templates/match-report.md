@@ -15,4 +15,16 @@
 - Example boards: ...
 - Rationale: ...
 - Residual risks: ... (required if similar)
-- Manual next steps: ... (required if none)
+
+## SoC / CPU creation
+
+Fill when outcome is `none`.
+
+- Action: created | blocked
+- Created: soc | cpu+soc | (empty if blocked)
+- Paths: ...
+- Architecture reused or created: ...
+- Evidence:
+  - <doc>: "<excerpt>"
+- Missing facts: ... (required if blocked)
+- Open TODOs: ...
